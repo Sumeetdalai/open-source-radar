@@ -395,6 +395,7 @@ Thank you to everyone who has made the radar better:
 - [@webdevsamran](https://github.com/webdevsamran): the "Kind of work" filter on the issue list ([#1092](https://github.com/TanbirRamim/open-source-radar/pull/1092))
 - [@sharp235](https://github.com/sharp235): commands for running one test file or tests by name in the PHP quickstart ([#1093](https://github.com/TanbirRamim/open-source-radar/pull/1093))
 - [@Rajjoshi77](https://github.com/Rajjoshi77): the Serbian translation of guide chapter 8 ([#1103](https://github.com/TanbirRamim/open-source-radar/pull/1103))
+- [@Sumeetdalai](https://github.com/Sumeetdalai): shorter Hindi home page strings ([#1108](https://github.com/TanbirRamim/open-source-radar/pull/1108))
 
 Your name goes here with your first merged pull request.
 
